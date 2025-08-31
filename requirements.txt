@@ -1,0 +1,9 @@
+eel
+pyttsx3
+SpeechRecognition
+pywhatkit
+wikipedia
+pyjokes
+pyautogui
+keyboard
+google-generativeai
